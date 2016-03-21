@@ -2,6 +2,12 @@
 
 [Please see the FAQ for common questions and answers.]()
 
+Please consider donating to the cause.  
+[![Donate](http://img.shields.io/paypal/donate.png?color=yellow)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6AA97KE54UJR4)
+
+For quick questions jump on Gitter and ask away.  
+[![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Makuna/Task?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
+
 # Overview
 This library provides an Arduino project with a Non-preemptive multitasking support that is compatible across hardware platforms.  
 Non-preemptive multitasking will never interrupt your code to switch to another task.  This means that to switch tasks it relies on you to write code in small pieces and return quickly.  
@@ -20,17 +26,17 @@ NOTE: Avoid the use of `delay()` in all high level code as the tasks timing shou
 * Esp8266 (currently the sleep feature is not functioning)
 * Most Arm based Arduinos (sleep and watchdog support are inconsistent).
 
-# [Examples]()
+# [Examples](https://github.com/Makuna/Task/wiki/Examples)
 There are several examples that will help you get started. They range from simple to complex and are always a good reference.
 
-# [Task Time]()
+# [Task Time](https://github.com/Makuna/Task/wiki/Task-Time)
 An important part of multi-tasking is understanding time.  This can be how often you need to do a task or how much time has passed since the last time your task was called.
 
-# [Sleep Support]()
+# [Sleep Support](https://github.com/Makuna/Task/wiki/Sleep-Mode)
 Microcontrollers often support the ability to go into a low power mode while still being able to quickly wake up and react to changes.  
 This library abstracts and includes that support inherently and will do the work for you.  
 
-# [Watchdog Support]()
+# [Watchdog Support](https://github.com/Makuna/Task/wiki/Watchdog-Support)
 Microcontrollers often support the ability to auto-reset when the code goes into an unexpected lockup.  These lockups can be caused from unexpected infinite loops or bugs.  But having your device sit in this locked up state isn't good, so the watchdog will monitor this and trigger a reset for you; thus restarting your device and code from a known good state.  
 This library will do the work to setup and "feed" the watchdog.  All you need to do is avoid using `delay()` and architect it into small pieces that return often.  
 
