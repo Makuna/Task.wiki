@@ -1,6 +1,6 @@
 (actively under construction)
 
-[Please see the FAQ for common questions and answers.]()
+[Please see the FAQ for common questions and answers.](https://github.com/Makuna/Task/wiki/FAQ)
 
 Please consider donating to the cause.  
 [![Donate](http://img.shields.io/paypal/donate.png?color=yellow)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=6AA97KE54UJR4)
