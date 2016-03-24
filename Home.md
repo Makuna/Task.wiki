@@ -44,7 +44,7 @@ Due to the unique features of sleep for each board type, the sleep support expos
 Microcontrollers often support the ability to auto-reset when the code goes into an unexpected lockup.  These lockups can be caused from unexpected infinite loops or bugs.  But having your device sit in this locked up state isn't good, so the watchdog will monitor this and trigger a reset for you; thus restarting your device and code from a known good state.  
 This library will do the work to setup and "feed" the watchdog.  All you need to do is avoid using `delay()` and architect it into small pieces that return often.  
 
-# [TaskManager]()
+# [TaskManager](https://github.com/Makuna/Task/wiki/Task-Manager-API)
 The TaskManager is the core of this library.  It will start and stop tasks, and call them to run in their time interval.
 
 # [Writing tasks]()
