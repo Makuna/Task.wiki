@@ -1,1 +1,0 @@
-The Esp8266 requires that the `WAKE` (GPIO16) pin be connected to the `RST` pin to allow the internal timer interrupt to wake up the CPU.
