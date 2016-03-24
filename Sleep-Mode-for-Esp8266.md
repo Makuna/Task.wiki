@@ -1,15 +1,18 @@
-The Esp8266 sleep support in this library will allow you to enter a low power mode by calling `EnterSleep()`.  This method requires a duration of how long to sleep in microseconds.  It also takes optional parameters to control the WiFi features and to store state that can be retrieved when the Esp8266 wakes up.
-
+The Esp8266 sleep support in this library will allow you to enter a low power mode by calling `EnterSleep()`.  
 ```
     void EnterSleep(uint32_t microSeconds, 
         void* state = NULL, 
         uint16_t sizeofState = 0, 
         WakeMode mode = WAKE_RF_DEFAULT);
 ```
-
-There is a hardware requirement to make the timed wake up work.  The `GPIO16` (WAKE) pin must be connected to the `RST` pin, otherwise it will never wake up.
-
-The WakeMode effects the WiFi radio.  The default should be good for most sketches, but it is exposed for those who need more control.  The explanation of the modes is not covered here and a search online for WakeMode or RFMode will provide the details.
+microSeconds - the time in microseconds to sleep.  If this is 0, then the Esp8266 will sleep until the `RST` pin is pulsed LOW.  If this is greater than 0, then the `RST` pin must be connected to the `WAKE` (GPIO16) pin so that when the internal RTC being used pulses the 'WAKE' pin, it will pulse the `RST` pin.
+state - a buffer of data that is stored in the RTC_MEM that can be retrieved with the RestartedFromSleep.
+sizeofState - the size of the passed in state buffer in bytes.
+mode - The state of the WiFi radio after the Esp8266 wakes up.  The default should be good for most sketches.
+  -  WAKE_RF_DEFAULT (0) : RF_CAL or not after deep-sleep wake up, depends on init data byte 108.
+  -  WAKE_RF_CAL (1): RF_CAL after deep-sleep wake up, there will be large current spike at startup
+  -  WAKE_RF_NO_CAL (2): no RF_CAL after deep-sleep wake up, there will only be small current draw at startup
+  -  WAKE_RF_DISABLED (4): disable RF after deep-sleep wake up, just like modem sleep, there will be the smallest current.
 
 The Esp8266 will wake up by restarting the complete sketch.  Due to this, all running state is lost unless it saved and then checked and retrieved in `setup()`.
 
