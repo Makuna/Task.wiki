@@ -21,6 +21,8 @@ This requires two momentary buttons attached to any io pins and ground. One butt
 The custom task is defined in the ButtonTask.h tab.
 
 ## ButtonInterrupt
+NOTE:  Due to differences between how CPU architectures sleep, this example is aimed at AVR chipsets.  
+
 This demonstrates the use of the Sleep feature of the Task library.  
 It will instance two custom ButtonTasks to monitor two different pins and call back when they change state; with de-bounce and auto repeat support. 
 An external interrupt is tied to the buttons to wake the Arduino up on any button press.
