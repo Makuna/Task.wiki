@@ -23,8 +23,8 @@ NOTE: Avoid the use of `delay()` in all high level code as the tasks timing shou
 
 # Supported Platforms
 * AVR 8 bit Arduino
-* Esp8266 (currently the sleep feature is not functioning)
-* Most Arm based Arduinos (sleep and watchdog support are inconsistent).
+* Esp8266  
+* Most Arm based Arduinos (sleep and watchdog features are not supported yet).
 
 # [Examples](https://github.com/Makuna/Task/wiki/Examples)
 There are several examples that will help you get started. They range from simple to complex and are always a good reference.
