@@ -145,4 +145,14 @@ void loop() {
     taskManager.Loop();
 }
 ```
-Now you can copy the BlinkingLed.h to any other sketches you want to use it on.  The next step would be to create a library with the BlinkingLed.h which means any fixes to it would get used by your other sketches; but that is beyond the scope of this walkthrough. 
+Now you can copy the BlinkingLed.h to any other sketches you want to use it on.  
+To make it more versatile, you may want to be able to adjust the timing on the blink on the fly.  This is easily done by adding the following public method to the new BlinkLed class
+```
+  void setBlinkSpeed(uint16_t onTime, uint16_t offTime) {
+    _taskOn.setTimeInterval(onTime);
+    _taskOff.setTimeInterval(offTime);
+  }
+```
+and now you can just call this `setBlinkSpeed()` to adjust the timing on the blinking, so a fast blink means one thing versus a normal slow blink.
+
+The next step would be to create a library with the BlinkingLed.h which means any fixes to it would get used by your other sketches; but that is beyond the scope of this walkthrough. 
