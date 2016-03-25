@@ -8,7 +8,7 @@ When examining your code for putting into tasks, examine first the top level fea
 
 Then consider periodic functions.  Some things you only want to do a set schedule.  Reading that temperature sensor is another good example here.  The room temperature doesn't change very fast, so only reading it once every 10 seconds is plenty fast enough.  
 
-## [Simple task sketch walk through]()
+## [Simple task sketch walk through](https://github.com/Makuna/Task/wiki/Simple-task-walk-through)
 This walk through will cover creating a blinking light task that could be reused in your projects.
 
 ## [Complex task sketch walk through]()
