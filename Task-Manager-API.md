@@ -5,7 +5,7 @@ The TaskManager will manage the running tasks and allow you to start and stop ta
 ## void Setup()
 This will initialize the TaskManager and prepare it for use. Call this first within Setup().
 
-## void Loop(uint8_t watchdogTimeOutFlag = WDTO_500MS)
+## void Loop(uint16_t watchdogTimeOutFlag = WDTO_500MS)
 This will allow the taskmanager to schedule tasks for work and call them to do work.  This should be called in the `loop()` of the sketch and often should now be the only thing called in it.
 
 ## void StartTask(Task* pTask)
