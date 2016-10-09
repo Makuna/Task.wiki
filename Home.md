@@ -50,5 +50,5 @@ This library will do the work to setup and "feed" the watchdog.  All you need to
 # [TaskManager](https://github.com/Makuna/Task/wiki/Task-Manager-API)
 The TaskManager is the core of this library.  It will start and stop tasks, and call them to run in their time interval.
 
-# [Writing tasks]()
+# [Writing tasks](https://github.com/Makuna/Task/wiki/Writing-tasks)
 There are several ways to write tasks depending on the complexity of the task needed.
