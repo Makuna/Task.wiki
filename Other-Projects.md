@@ -7,3 +7,5 @@ As of June 2016 it supports the following:
 * TSL2561 light sensor
 * LDR sensor of the WittyCloud module
  
+## [GitHub/Uweklaus/ESP8266-SensorLights](https://github.com/Uweklaus/ESP8266-SensorLights)  
+A complete sketch demonstrating a Sensor driven garden lights controlled by ESP8266 and MQTT reporting via Mosquito
