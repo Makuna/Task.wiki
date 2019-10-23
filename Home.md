@@ -23,8 +23,8 @@ NOTE: Avoid the use of `delay()` in all high level code as the tasks timing shou
 
 # Supported Platforms
 * AVR 8 bit Arduino
-* Esp8266  
-* Most Arm based Arduinos (sleep and watchdog features are not supported yet).
+* ESP8266  
+* Most RM based Arduinos (sleep and watchdog features are not supported yet).
 
 # [Examples](https://github.com/Makuna/Task/wiki/Examples)
 There are several examples that will help you get started. They range from simple to complex and are always a good reference.
@@ -40,7 +40,7 @@ Microcontrollers often support the ability to go into a low power mode while sti
 This library abstracts and includes that support inherently and will do the work for you.  
 Due to the unique features of sleep for each board type, the sleep support exposed is also unique for each.  Select one of the below to see specifics:  
 * [AVR Boards](https://github.com/Makuna/Task/wiki/Sleep-Mode-for-AVR)
-* [Esp8266 boards](https://github.com/Makuna/Task/wiki/Sleep-Mode-for-Esp8266)
+* [ESP8266 boards](https://github.com/Makuna/Task/wiki/Sleep-Mode-for-Esp8266)
 * ARM (unsupported at the moment)
 
 # [Watchdog Support](https://github.com/Makuna/Task/wiki/Watchdog-Support)
