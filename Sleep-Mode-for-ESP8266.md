@@ -36,7 +36,7 @@ void setup() {
 ```
 
 ## Sleep with saved state
-This example demonstrates how to enter sleep and save some state so that when you wake, you are given context to apply  when the Arduino wakes up from sleep.  60 seconds after the call to `EnterSleep()` the ESP8266 will restart the sketch; where the check for `RestartedFromSleep()` can be used to do specific work as needed.
+This example demonstrates how to enter sleep and save some state so that when you wake, you are given context to apply  when the ESP8266 wakes up from sleep.  60 seconds after the call to `EnterSleep()` the ESP8266 will restart the sketch; where the check for `RestartedFromSleep()` can be used to do specific work as needed.
 
 ```
 TaskManager taskManager;
