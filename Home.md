@@ -30,7 +30,7 @@ NOTE: Avoid the use of `delay()` in all high level code as the tasks timing shou
 There are several examples that will help you get started. They range from simple to complex and are always a good reference.
 
 # [Projects that use this library](https://github.com/Makuna/Task/wiki/Other-Projects)
-There are other projects use this library to solve problems and create useful solutions.  You may find someone has already provided a feature you are looking for.
+There are other projects that use this library to solve problems and create useful solutions.  You may find someone has already provided a feature you are looking for.
 
 # [Task Time](https://github.com/Makuna/Task/wiki/Task-Time)
 An important part of multi-tasking is understanding time.  This can be how often you need to do a task or how much time has passed since the last time your task was called.
