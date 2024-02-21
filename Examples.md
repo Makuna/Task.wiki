@@ -1,8 +1,8 @@
 Below are the descriptions of the included examples.  You can find these in the Library menu item.
 
 ## BlinkUsingTaskFunctions
-This demonstrates the use of the FunctionTask feature of Task library. It will uses tasks to blink a LED repeatedly without the use of `delay()`.  
-In this example, tasks are declared at the top and are associated with a function that will be run when the task gets called to update.  The tasks will continuously toggle their running state; starting the other, which will turn off and on the led.
+This demonstrates the use of the FunctionTask feature of Task library. It will use tasks to blink an LED repeatedly without the use of `delay()`.  
+In this example, tasks are declared at the top and are associated with a function that will be run when the task gets called to update.  The tasks will continuously toggle their running state; starting the other, which will turn off and on the LED.
 
 ## BlinkUsingTaskMacros
 This demonstrates the use of the Task macros feature of Task library. It will use a custom tasks defined using the helper macros to blink a LED repeatedly.  
