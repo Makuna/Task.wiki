@@ -36,9 +36,7 @@ There are other projects that use this library to solve problems and create usef
 An important part of multi-tasking is understanding time.  This can be how often you need to do a task or how much time has passed since the last time your task was called.
 
 # Sleep Support
-Microcontrollers often support the ability to go into a low power mode while still being able to quickly wake up and react to changes.  This is useful for projects that are powered from a battery.
-This library abstracts and includes that support inherently and will do the work for you.  
-Due to the unique features of sleep for each board type, the sleep support exposed is also unique for each.  Select one of the below to see specifics:  
+Microcontrollers often support the ability to go into a low power mode while still being able to quickly wake up and react to changes.  This is useful for projects that are powered from a battery.  This library abstracts and includes that support inherently and will do the work for you.  Due to the unique features of sleep for each board type, the sleep support exposed is also unique for each.  Select one of the below to see specifics:  
 * [AVR Boards](https://github.com/Makuna/Task/wiki/Sleep-Mode-for-AVR)
 * [ESP8266 boards](https://github.com/Makuna/Task/wiki/Sleep-Mode-for-Esp8266)
 * ARM (unsupported at the moment)
