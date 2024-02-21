@@ -9,8 +9,7 @@ For quick questions jump on Gitter and ask away.
 [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/Makuna/Task?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
 # Overview
-This library provides an Arduino project with a Non-preemptive multitasking support that is compatible across hardware platforms.  
-Non-preemptive multitasking will never interrupt your code to switch to another task.  This means that to switch tasks it relies on you to write code in small pieces and return quickly.  
+This library provides an Arduino project with a non-preemptive multitasking support that is compatible across hardware platforms.  Non-preemptive multitasking will never interrupt your code to switch to another task.  This means that to switch tasks it relies on you to write code in small pieces and return quickly.  
 
 This model has several benefits for small microcontrollers when compared to a preemptive task system.  
 * There is little need to protect variables from being accessed from other tasks since only one is run at one time. This makes code less complex and less fragile.
